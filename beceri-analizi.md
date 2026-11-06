@@ -1,0 +1,27 @@
+# Beceri Boşluk Analizi
+
+Kaynak: `ilan-analizi.md` içindeki 10 ilan.
+
+## Sayım yöntemi
+
+<!-- Nasıl saydın? Örn: bir beceri bir ilanda birden fazla geçse de 1 sayılır; çekirdek ve dilek listesini ayrı mı saydın, birlikte mi? -->
+
+## Tüm beceriler (ham sayım)
+
+| Beceri | İlan sayısı (/10) | Çekirdek | Dilek |
+|---|---|---|---|
+| | | | |
+
+## En sık 5 beceri
+
+| # | Beceri | Sayı (/10) | Durum | Kanıt (path kartı / repo URL) |
+|---|---|---|---|---|
+| 1 | | | ✅ karşılandı / ❌ eksik | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+
+## Capstone seçimi
+
+<!-- Bir paragraf: Bu veriye göre hangi capstone adayını seçeceksin ve neden? "Ne inşa edersem işe yarar?" sorusunun yazılı cevabı. -->
