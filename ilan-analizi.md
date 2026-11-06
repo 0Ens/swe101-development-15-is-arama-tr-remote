@@ -89,6 +89,10 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - 
 
 **Karşılama durumum:** 
+- 
+
+**Zayıf / Eksik:**
+- 
 
 ---
 
@@ -111,6 +115,10 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - 
 
 **Karşılama durumum:** 
+- 
+
+**Zayıf / Eksik:**
+- 
 
 ---
 
@@ -133,6 +141,10 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - 
 
 **Karşılama durumum:** 
+- 
+
+**Zayıf / Eksik:**
+- 
 
 ---
 
@@ -155,6 +167,10 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - 
 
 **Karşılama durumum:** 
+- 
+
+**Zayıf / Eksik:**
+- 
 
 ---
 
@@ -177,6 +193,10 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - 
 
 **Karşılama durumum:** 
+- 
+
+**Zayıf / Eksik:**
+- 
 
 ---
 
@@ -199,6 +219,10 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - 
 
 **Karşılama durumum:** 
+- 
+
+**Zayıf / Eksik:**
+- 
 
 ---
 
@@ -221,6 +245,10 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - 
 
 **Karşılama durumum:** 
+- 
+
+**Zayıf / Eksik:**
+- 
 
 ---
 
@@ -243,6 +271,10 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - 
 
 **Karşılama durumum:** 
+- 
+
+**Zayıf / Eksik:**
+- 
 
 ---
 
@@ -265,3 +297,7 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - 
 
 **Karşılama durumum:** 
+- 
+
+**Zayıf / Eksik:**
+- 
