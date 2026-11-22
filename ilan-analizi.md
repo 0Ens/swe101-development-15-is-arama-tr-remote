@@ -78,7 +78,7 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 | Şirket | Peak |
 | Lokasyon / Remote | İstanbul / İş yerinde |
 | Pazar | TR |
-| Kaynak URL | https://www.linkedin.com/jobs/view/4485824871|
+| Kaynak URL | https://www.linkedin.com/jobs/view/4485824871/ |
 | Erişim tarihi | 2026-11-22 |
 | Maaş | (belirtilmemiş) |
 
@@ -98,7 +98,7 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 **Karşılama durumum:** 
 - Yazılım mühendisliği son sınıf öğrencisiyim (Bu yazın sonunda mezun olmam bekleniyor), rol "New Grad" olduğu için uyuyor
 - JavaScript/TypeScript ile iyi seviyedeyim; backend projelerim Node.js ve Express ile https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri
-- İlişkisel veritabanı: SQLite ile repository katmanlı API https://github.com/0Ens/development-07-sql-ve-veritabani ve web sitesi projemde Supabase (PostgreSQL)
+- İlişkisel veritabanı: SQLite ile repository katmanlı API https://github.com/0Ens/development-07-sql-ve-veritabani ve web sitesi projemde Supabase (PostgreSQL; repo private, mülakatta gösterilebilir)
 - Programlama temelleri: veri yapıları ve algoritma çalışmalarım https://github.com/0Ens/swe101-development-02-veri-yapilari-algoritmik-dusunme ve https://github.com/0Ens/swe101-development-14-mulakat-ve-leetcode
 - Kaliteli kod, yayınlama ve bakım: testler, CI ve canlı deployment https://github.com/0Ens/development-10-deployment-ve-docker
 - Docker (dilek): https://github.com/0Ens/development-10-deployment-ve-docker
