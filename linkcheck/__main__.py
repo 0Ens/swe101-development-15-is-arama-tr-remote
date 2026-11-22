@@ -8,7 +8,7 @@ import argparse
 import sys
 from pathlib import Path
 
-from linkcheck.report import check_urls, format_report, index_urls, summarize
+from linkcheck.report import Fetch, check_urls, default_fetch, format_report, index_urls, summarize
 
 
 def default_files() -> list[Path]:
@@ -16,7 +16,7 @@ def default_files() -> list[Path]:
     return [p for p in files if p.name.lower() != "readme.md"]
 
 
-def main(argv: list[str] | None = None) -> int:
+def main(argv: list[str] | None = None, fetch: Fetch = default_fetch) -> int:
     parser = argparse.ArgumentParser(
         prog="python -m linkcheck",
         description="Markdown/CSV dosyalarındaki URL'lerin HTTP durumunu kontrol eder.",
@@ -33,7 +33,7 @@ def main(argv: list[str] | None = None) -> int:
     index = index_urls(docs)
     print(f"{len(files)} dosyada {len(index)} benzersiz URL bulundu, kontrol ediliyor...\n")
 
-    results = check_urls(index)
+    results = check_urls(index, fetch=fetch)
     print(format_report(results))
 
     counts = summarize(results)
