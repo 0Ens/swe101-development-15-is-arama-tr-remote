@@ -318,3 +318,14 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 
 **Zayıf / Eksik:**
 - 
+
+
+---
+
+## Elenen ilanlar
+
+Junior/entry-level olmadığı için 10 ilana dahil edilmeyen ilanlar.
+
+| Rol | Şirket | Kaynak URL | Erişim tarihi | Eleme sebebi |
+|---|---|---|---|---|
+| Backend ve Gömülü Yazılım Geliştirme Mühendisi | Aselsan (Ankara, iş yerinde) | https://www.linkedin.com/jobs/view/4485071242/ | 2026-11-22 | LinkedIn "Kıdem düzeyi: Uzman"; C/C++ ile backend/gömülü projelerde görev almış olmayı şart koşuyor. LinkedIn'de "junior backend engineer" aramasında çıktı, yani arama sonucu ilanın junior olduğunu garanti etmiyor. |
