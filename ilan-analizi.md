@@ -117,25 +117,36 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 
 | Alan | Bilgi |
 |---|---|
-| Rol | |
-| Şirket | |
-| Lokasyon / Remote | |
-| Pazar | TR / Remote |
-| Kaynak URL | |
-| Erişim tarihi | YYYY-AA-GG |
+| Rol | Software Engineer New Grad |
+| Şirket | Good Job Games |
+| Lokasyon / Remote | İstanbul (Sarıyer) / İş yerinde |
+| Pazar | TR |
+| Kaynak URL | https://www.linkedin.com/jobs/view/4397792292/ |
+| Erişim tarihi | 2026-11-22 |
 | Maaş | (belirtilmemiş) |
 
 **Çekirdek şartlar**
-- 
+- Bachelor's Degree in Computer Science or other engineering departments
+- Understanding distributed, highly scalable, low latency, fault tolerant backend architecture fundamentals
+- Knowledge of the Go programming language at an entry-level, including experience with basic Go syntax and concepts such as goroutines and channels
+- Strong engineering, design and architecture skills
+- Familiarity with AWS, NoSQL/in memory databases, DevOps practices and CI/CD tools
+- Passion for Match Villains and mobile puzzle games in general
 
 **Dilek listesi**
-- 
+- (İlanda ayrı bir dilek bölümü yok; tüm maddeler "Desired skills and experiences" başlığı altında tek liste halinde, bu yüzden hepsi çekirdekte)
 
 **Karşılama durumum:** 
-- 
+- Yazılım mühendisliği son sınıf öğrencisiyim (Bu yazın sonunda mezun olmam bekleniyor), rol "New Grad" olduğu için uyuyor
+- Mühendislik ve tasarım (kısmen): repository katmanlı API https://github.com/0Ens/development-07-sql-ve-veritabani ve client/server ayrımı olan proje https://github.com/0Ens/development-10-deployment-ve-docker
+- DevOps ve CI/CD: Dockerfile, CI ve canlı deployment https://github.com/0Ens/development-10-deployment-ve-docker
+- Match Villains ve mobil puzzle oyunları: oynuyorum
 
 **Zayıf / Eksik:**
-- 
+- Go: eksik. Hiç kullanmadım (goroutine ve channel dahil)
+- Dağıtık, ölçeklenebilir backend mimarisi: zayıf. Dersini aldım ama bu konuda projem yok
+- AWS: eksik. Deployment deneyimim Vercel ve Render ile
+- NoSQL / in-memory veritabanı: eksik
 
 ---
 
