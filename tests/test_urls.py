@@ -18,3 +18,8 @@ def test_gecersiz_urlleri_eler():
 def test_ciplak_urlyi_yakalar():
     metin = "Ilan Linki: https://kariyer.net/ilan/123 burada."
     assert extract_urls(metin) == ["https://kariyer.net/ilan/123"]
+
+
+def test_tablo_ayiricisini_urlye_katmaz():
+    metin = "| Kaynak URL | https://a.com/ilan/1|"
+    assert extract_urls(metin) == ["https://a.com/ilan/1"]
