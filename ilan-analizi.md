@@ -154,25 +154,45 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 
 | Alan | Bilgi |
 |---|---|
-| Rol | |
-| Şirket | |
-| Lokasyon / Remote | |
-| Pazar | TR / Remote |
-| Kaynak URL | |
-| Erişim tarihi | YYYY-AA-GG |
-| Maaş | (belirtilmemiş) |
+| Rol | Junior Software Engineer with Accounting Experience |
+| Şirket | Sezzle |
+| Lokasyon / Remote | İstanbul (Uzaktan) |
+| Pazar | Remote (ABD şirketi, Türkiye'den uzaktan çalışmaya açık) |
+| Kaynak URL | https://www.linkedin.com/jobs/view/4490521139/ |
+| Erişim tarihi | 2026-11-22 |
+| Maaş | $1,500 - $4,000 per month |
 
 **Çekirdek şartlar**
-- 
+- Prior experience as an accountant or financial analyst
+
+- Solid understanding of financial operations such as reconciliation, reporting, and compliance.
+
+- Proficient in at least one programming language (e.g. Python, Java, Go) and familiar with database systems like MySQL or PostgreSQL
+
+- Experience with backend API development
+
+- Experience with relational database storage and retrieval
+
+- Familiarity with software engineering tools, software development methodology, and release processes
+
+- Demonstrated experience working with Claude or equivalent large language model tools is required; candidates must be comfortable leveraging AI to enhance productivity, research, and communication.
+
+- Bachelor's Degree in Accounting, Computer Science, or a related field
 
 **Dilek listesi**
-- 
+- (İlanda ayrı bir dilek bölümü yok)
 
 **Karşılama durumum:** 
-- 
+- Backend API geliştirme: Node.js ve Express ile auth'lu API https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri
+- İlişkisel veritabanı: SQLite ile repository katmanlı API https://github.com/0Ens/development-07-sql-ve-veritabani ve web sitesi projemde Supabase (PostgreSQL; repo private, mülakatta gösterilebilir)
+- Geliştirme araçları ve release süreci: testler, CI ve canlı deployment https://github.com/0Ens/development-10-deployment-ve-docker
+- Claude / LLM araçları: projelerimde Claude Code ile çalışıyorum, bu repo da öyle https://github.com/0Ens/swe101-development-15-is-arama-tr-remote
 
 **Zayıf / Eksik:**
-- 
+- Muhasebeci / finansal analist deneyimi: eksik
+- Finansal operasyonlar (mutabakat, raporlama, uyum): eksik
+- Python, Java veya Go: zayıf. Ana dilim JavaScript; Python projem var (https://github.com/0Ens/swe101-02-veri-ve-ai) ama backend değil
+- Lisans: henüz mezun değilim (bu yazın sonunda mezun olmam bekleniyor); ilan Insider One'dan farklı olarak "son sınıf" seçeneği vermiyor
 
 ---
 
