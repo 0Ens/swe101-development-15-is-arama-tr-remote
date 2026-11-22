@@ -6,10 +6,11 @@ Bu modüldeki fonksiyonlar saftır: ağa çıkmaz, dosya okumaz.
 import re
 from urllib.parse import urlparse
 
-# http:// veya https:// ile başlayan, boşluk ve köşeli/açılı parantez/tırnak
-# içermeyen her şeyi yakalar. Hem [yazı](url) hem <url> hem de çıplak URL
-# bu desenle bulunur; markdown'a özgü kapanış karakterleri aşağıda kırpılır.
-_URL_PATTERN = re.compile(r"https?://[^\s<>\[\]\"'`]+", re.IGNORECASE)
+# http:// veya https:// ile başlayan, boşluk, köşeli/açılı parantez, tırnak
+# ve markdown tablo ayırıcısı (|) içermeyen her şeyi yakalar. Hem [yazı](url)
+# hem <url> hem de çıplak URL bu desenle bulunur; markdown'a özgü kapanış
+# karakterleri aşağıda kırpılır.
+_URL_PATTERN = re.compile(r"https?://[^\s<>\[\]\"'`|]+", re.IGNORECASE)
 
 # URL'nin sonuna yapışmış olabilecek, URL'ye ait olmayan noktalama.
 _TRAILING_PUNCT = ".,;:!?*_"
