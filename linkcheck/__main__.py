@@ -24,6 +24,11 @@ def main(argv: list[str] | None = None, fetch: Fetch = default_fetch) -> int:
     parser.add_argument("files", nargs="*", type=Path, help="taranacak dosyalar")
     args = parser.parse_args(argv)
 
+    # Windows'ta çıktı pipe'a/dosyaya gidince varsayılan kodlama cp1252 olur
+    # ve rapordaki Türkçe karakterler (ğ, ı, ş) yazılamaz; UTF-8'e zorla.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+
     files = args.files or default_files()
     if not files:
         print("Taranacak dosya bulunamadı.")
