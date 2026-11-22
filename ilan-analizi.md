@@ -74,25 +74,42 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 
 | Alan | Bilgi |
 |---|---|
-| Rol | |
-| Şirket | |
-| Lokasyon / Remote | |
-| Pazar | TR / Remote |
-| Kaynak URL | |
-| Erişim tarihi | YYYY-AA-GG |
+| Rol | Software Engineer, Backend (New Grad) |
+| Şirket | Peak |
+| Lokasyon / Remote | İstanbul / İş yerinde |
+| Pazar | TR |
+| Kaynak URL | https://www.linkedin.com/jobs/view/4485824871|
+| Erişim tarihi | 2026-11-22 |
 | Maaş | (belirtilmemiş) |
 
 **Çekirdek şartlar**
-- 
+- University degree in Computer Science or any equivalent department
+- Good command of various programming languages (such as Java, JavaScript, or C#) and experience with best practices and idioms of these languages
+- Experience in Java Spring Boot based software development and backend systems
+- Knowledge of relational and non-relational databases
+- Strong engineering skills and programming fundamentals
+- Apart from language and technology, an understanding of software architecture design, OOP and principles of design patterns on various scales
+- Meticulous attention to detail and a passion for developing, releasing, and maintaining high-quality code
 
 **Dilek listesi**
-- 
+- Having experience in casual mobile games is a big advantage
+- Familiarity with Memcache, Redis, Elasticsearch and Docker is plus
 
 **Karşılama durumum:** 
-- 
+- Yazılım mühendisliği son sınıf öğrencisiyim (Bu yazın sonunda mezun olmam bekleniyor), rol "New Grad" olduğu için uyuyor
+- JavaScript/TypeScript ile iyi seviyedeyim; backend projelerim Node.js ve Express ile https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri
+- İlişkisel veritabanı: SQLite ile repository katmanlı API https://github.com/0Ens/development-07-sql-ve-veritabani ve web sitesi projemde Supabase (PostgreSQL)
+- Programlama temelleri: veri yapıları ve algoritma çalışmalarım https://github.com/0Ens/swe101-development-02-veri-yapilari-algoritmik-dusunme ve https://github.com/0Ens/swe101-development-14-mulakat-ve-leetcode
+- Kaliteli kod, yayınlama ve bakım: testler, CI ve canlı deployment https://github.com/0Ens/development-10-deployment-ve-docker
+- Docker (dilek): https://github.com/0Ens/development-10-deployment-ve-docker
+- Casual oyun (dilek, kısmen): tarayıcıda oynanan casual oyunum https://github.com/0Ens/swe101-development-12-rol-turu-embedded-game ve ayrı bir mobil uygulamam https://github.com/0Ens/development-11-rol-turu-mobile var, ama mobil oyun değil
 
 **Zayıf / Eksik:**
-- 
+- Java Spring Boot: eksik. Java dersi aldım ama Spring Boot ile proje yapmadım
+- İlişkisel olmayan veritabanı: eksik (Supabase de PostgreSQL, yani ilişkisel)
+- OOP ve tasarım desenleri: zayıf. Dersini aldım, repository pattern kullandım ama sınıf tabanlı bir OOP projem yok
+- C#: hiç kullanmadım (ilan Java, JS veya C# dediği için JS ile karşılıyorum)
+- Memcache, Redis, Elasticsearch (dilek): eksik
 
 ---
 
