@@ -19,7 +19,7 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 | Rol | Junior Backend Engineer |
 | Şirket | Insider One |
 | Lokasyon / Remote | İstanbul (Uzaktan) |
-| Pazar | Remote |
+| Pazar | TR (İstanbul merkezli şirket, uzaktan çalışma) |
 | Kaynak URL | https://linkedin.com/jobs/view/4488017611/ |
 | Erişim tarihi | 2026-11-06 |
 | Maaş | (belirtilmemiş) |
