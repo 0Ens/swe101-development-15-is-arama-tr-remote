@@ -252,25 +252,42 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 
 | Alan | Bilgi |
 |---|---|
-| Rol | |
-| Şirket | |
-| Lokasyon / Remote | |
-| Pazar | TR / Remote |
-| Kaynak URL | |
-| Erişim tarihi | YYYY-AA-GG |
+| Rol | Junior Software Engineer |
+| Şirket | Thread & Logic |
+| Lokasyon / Remote | Berlin (Uzaktan) |
+| Pazar | Remote (yalnızca Almanya: "we are hiring in Germany") |
+| Kaynak URL | https://www.linkedin.com/jobs/view/4494318871/ |
+| Erişim tarihi | 2026-11-25 |
 | Maaş | (belirtilmemiş) |
 
 **Çekirdek şartlar**
-- 
+- Working knowledge of one programming language and a framework around it, from study, an internship or a side project
+
+- Basic HTML, CSS, and JavaScript for the browser side of a screen
+
+- Some experience with a relational database and writing a query or two, from a course or a small project
+
+- Git, including branches and pull requests, from group work or a repository of your own
 
 **Dilek listesi**
-- 
+- TypeScript or another typed language
+
+- Familiarity with a cloud platform and its deployment basics.
+
+- Docker, or any experience running a service outside your own machine
 
 **Karşılama durumum:** 
-- 
+- Bir dil ve framework: Node.js ve Express ile backend https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri
+- Tarayıcı tarafı (HTML/CSS/JS): React arayüzü olan canlı proje https://development-10-deployment-ve-docker.vercel.app
+- İlişkisel veritabanı ve sorgu: SQLite ile repository katmanlı API https://github.com/0Ens/development-07-sql-ve-veritabani
+- Git, branch ve pull request: agentic coding ile geliştirdiğim kendi uygulamamda her özelliği ayrı branch ve PR ile ilerlettim https://github.com/0Ens/origami-guide/pulls?q=is%3Apr
+- Grup çalışmasında Git: okul için gönüllü yaptığımız grup projesi; kodu ortak repoda arkadaşımın hesabından geliştirdik, kendi hesabımdan README PR'ı açtım https://github.com/zeynepsusosun/exam-scheduler/pull/1
+- TypeScript (dilek): TypeScript ile yazılmış tarayıcı oyunu https://github.com/0Ens/swe101-development-12-rol-turu-embedded-game
+- Docker ve servisi kendi makinem dışında çalıştırma (dilek): Docker, CI ve canlı deployment https://github.com/0Ens/development-10-deployment-ve-docker
 
 **Zayıf / Eksik:**
-- 
+- Lokasyon: ilan yalnızca Almanya'dan işe alıyor; uzaktan çalışma Almanya içinde geçerli, Türkiye'den uzaktan çalışmak mümkün değil. Çalışma izni sağlanırsa Almanya'ya taşınmaya açığım
+- Cloud platform (dilek): kısmen. Vercel ve Render'a deploy ettim ama AWS, GCP veya Azure kullanmadım
 
 ---
 
