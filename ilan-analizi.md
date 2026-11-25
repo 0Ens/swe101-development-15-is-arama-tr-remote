@@ -253,12 +253,14 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 | Alan | Bilgi |
 |---|---|
 | Rol | Junior Software Engineer |
-| Şirket | Thread & Logic |
+| Şirket | Thread & Logic (https://www.linkedin.com/company/thread-and-logic/) |
 | Lokasyon / Remote | Berlin (Uzaktan) |
 | Pazar | Remote (yalnızca Almanya: "we are hiring in Germany") |
 | Kaynak URL | https://www.linkedin.com/jobs/view/4494318871/ |
 | Erişim tarihi | 2026-11-25 |
 | Maaş | (belirtilmemiş) |
+
+Not: İlan 2026-11-25'teki analizden sonra kaldırıldı (LinkedIn "Page not found"); şirket sayfası hâlâ yayında.
 
 **Çekirdek şartlar**
 - Working knowledge of one programming language and a framework around it, from study, an internship or a side project
