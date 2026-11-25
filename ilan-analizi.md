@@ -295,25 +295,53 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 
 | Alan | Bilgi |
 |---|---|
-| Rol | |
-| Şirket | |
-| Lokasyon / Remote | |
-| Pazar | TR / Remote |
-| Kaynak URL | |
-| Erişim tarihi | YYYY-AA-GG |
-| Maaş | (belirtilmemiş) |
+| Rol | Junior Web Developer |
+| Şirket | Storyteller |
+| Lokasyon / Remote | Türkiye (Uzaktan) |
+| Pazar | TR (yalnızca Türkiye'den uzaktan işe alım: "Fully remote working anywhere in Turkey") |
+| Kaynak URL | https://storyteller.applytojob.com/apply/xBkzn0j5hF/Junior-Web-Developer |
+| Erişim tarihi | 2026-11-25 |
+| Maaş | Yıllık en fazla 23.000 EUR ("Up to EUR 23,000") |
 
 **Çekirdek şartlar**
-- 
+- A genuine excitement for AI and AI-assisted coding - this is must have. You're curious about LLMs and actively use (or are eager to use) code assistants and AI APIs to move faster, while verifying outputs with tests and sound reasoning
+
+- Clear problem-solving: you can break a task down, reason from first principles, and explain trade-offs simply
+
+- Reliability and follow-through: you meet agreed timelines, communicate early if blocked, and finish well
+
+- Openness to feedback: you're coachable, curious, and iterate based on what you learn
+
+- Strong written and verbal communication: you can collaborate well in a remote setting
+
+- Reliable, consistent internet access for remote work
 
 **Dilek listesi**
-- 
+- Side projects, a small repo, open-source contributions, or a write-up showing how you learn.
+
+- Exposure to TypeScript, React, basic APIs/HTTP, or simple databases (SQL, NoSQL)
+
+- Familiarity with mobile or web SDKs is a bonus (we ship iOS, Android and Web).
+
+- Interest in sports, media, or content tech.
+
+Not: İlan diploma şartı koymuyor ("Backgrounds we've seen succeed include maths, physics, bootcamps, and self-taught routes - a CS degree is not required").
 
 **Karşılama durumum:** 
-- 
+- AI destekli kodlama + çıktıyı testle doğrulama (must-have): bu repoda Claude Code ile çalıştım, testleri koddan önce yazdım ve üretilen kodu testlerle doğruladım https://github.com/0Ens/swe101-development-15-is-arama-tr-remote
+- Problem çözme ve trade-off anlatma: çözdüğüm problemleri ve yaptığım trade-off'ları açıkladığım repo https://github.com/0Ens/swe101-development-14-mulakat-ve-leetcode
+- Uzaktan iş birliği: okul için gönüllü yaptığımız grup projesini uzaktan yürüttük https://github.com/zeynepsusosun/exam-scheduler/pull/1
+- Side project (dilek): canlıya aldığım proje https://github.com/0Ens/development-10-deployment-ve-docker (canlı: https://development-10-deployment-ve-docker.vercel.app)
+- TypeScript (dilek): https://github.com/0Ens/swe101-development-12-rol-turu-embedded-game
+- React (dilek): https://github.com/0Ens/development-09-react-komponent-dusuncesi
+- Basic APIs/HTTP (dilek): Express ile API https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri
+- Simple databases (dilek): SQL https://github.com/0Ens/development-07-sql-ve-veritabani
+- Mobile SDK (dilek): Expo ile mobil uygulama geliştirip Expo Go ile test ettim https://github.com/0Ens/development-11-rol-turu-mobile
+- Spor, medya, içerik teknolojisine ilgi (dilek): var
 
 **Zayıf / Eksik:**
-- 
+- NoSQL (dilek): eksik. Veritabanı deneyimim yalnızca SQL
+- Rol tam backend değil: SDK, servis ve API işleri bir arada, full-stack'e yakın (take-home Python veya Node/TS)
 
 ---
 
