@@ -200,25 +200,51 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 
 | Alan | Bilgi |
 |---|---|
-| Rol | |
-| Şirket | |
-| Lokasyon / Remote | |
-| Pazar | TR / Remote |
-| Kaynak URL | |
-| Erişim tarihi | YYYY-AA-GG |
-| Maaş | (belirtilmemiş) |
+| Rol | Software Engineer (New Grad) |
+| Şirket | Realm Alliance |
+| Lokasyon / Remote | United States (Remote) |
+| Pazar | Remote (yalnızca ABD lokasyonu) |
+| Kaynak URL | https://www.linkedin.com/jobs/view/4457343355/ |
+| Erişim tarihi | 2026-11-25 |
+| Maaş | 105K USD/yr - 150K USD/yr |
 
 **Çekirdek şartlar**
-- 
+- BS in Computer Science or a related field
+
+- Strong CS fundamentals - data structure, algorithms, and system design
+
+- Proficiency with agentic coding tools (Claude Code, Codex or Cursor) and an AI-first development style
+
+- Comfort working across the stack
+
+- Ability to work independently and ramp without heavy hand-holding
 
 **Dilek listesi**
-- 
+- Prior internship experience working on a production codebase
+
+- Strong TypeScript proficiency
+
+- AI, computer vision, or ML experience
+
+- Startup or fast-paced team experience
+
+- US citizen or permanent resident
 
 **Karşılama durumum:** 
-- 
+- Yazılım mühendisliği son sınıf öğrencisiyim (Bu yazın sonunda mezun olmam bekleniyor), ilan başlığı "New Grad"
+- CS temelleri (veri yapıları ve algoritmalar): https://github.com/0Ens/swe101-development-02-veri-yapilari-algoritmik-dusunme ve https://github.com/0Ens/swe101-development-14-mulakat-ve-leetcode
+- Agentic kodlama araçları: projelerimde Claude Code ile çalışıyorum, bu repo da öyle https://github.com/0Ens/swe101-development-15-is-arama-tr-remote
+- Stack boyunca çalışma: React arayüz, Express API, Docker ve CI ile canlıya alınmış proje https://github.com/0Ens/development-10-deployment-ve-docker (canlı: https://development-10-deployment-ve-docker.vercel.app)
+- Bağımsız çalışma: canlı projelerimi baştan sona kendim geliştirip yayına aldım (yukarıdaki development-10)
+- TypeScript (dilek): TypeScript ile yazılmış tarayıcı oyunu https://github.com/0Ens/swe101-development-12-rol-turu-embedded-game
+- Startup deneyimi (dilek): stajımı startup benzeri bir şirkette yaptım
 
 **Zayıf / Eksik:**
-- 
+- Lokasyon: ilan "United States (Remote)"; ABD'de yaşamadığım için Türkiye'den başvuru büyük ihtimalle mümkün değil
+- System design: zayıf. Bunu gösteren bir projem yok
+- Production kod tabanında staj (dilek): kısmen. Stajım var ama canlı bir ürünün kodunda çalışmadım; canlı projelerimi kendim yaptım
+- AI / computer vision / ML (dilek): zayıf. Python ile veri analizi projem var (https://github.com/0Ens/swe101-02-veri-ve-ai) ama ML modeli yok
+- ABD vatandaşlığı / oturum izni (dilek): yok
 
 ---
 
