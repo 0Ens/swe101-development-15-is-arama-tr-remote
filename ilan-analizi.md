@@ -351,25 +351,48 @@ Not: İlan diploma şartı koymuyor ("Backgrounds we've seen succeed include mat
 
 | Alan | Bilgi |
 |---|---|
-| Rol | |
-| Şirket | |
-| Lokasyon / Remote | |
-| Pazar | TR / Remote |
-| Kaynak URL | |
-| Erişim tarihi | YYYY-AA-GG |
-| Maaş | (belirtilmemiş) |
+| Rol | Junior Backend Developer |
+| Şirket | Los Angeles Apparel |
+| Lokasyon / Remote | Los Angeles, iş yerinde (on-site) |
+| Pazar | Diğer (Los Angeles, on-site; Türkiye'den çalışılamaz) |
+| Kaynak URL | https://www.indeed.com/viewjob?jk=cfd19ba4a3cf4a10&from=shareddesktop_copy |
+| Erişim tarihi | 2026-11-26 |
+| Maaş | Saatlik 18.42$ (ilan metninden, sayfadan doğrulanmadı) |
 
 **Çekirdek şartlar**
-- 
+- 0-2 years of experience in backend development, data engineering, or a related techincal role (internships and academic projects count)
+
+- Proficiency in Python and working knowledge of SQL
+
+- Foundational understanding of relational databases, data modeling, and ETL concepts
+
+- Exposure to or interest in API development and system integrations 
+
+- Familiarity with dashboarding or data visualization tools (Tableau, Power BI, or similar) is a plus
+
+- Eagerness to learn ERP systems and enterprise software workflows
+
+- Strong communication skills with willingness to collaborate across technical and non-technical teams
+
+- Bachelor's degree in Computer Science, Information System, or equivalent professional experience
 
 **Dilek listesi**
-- 
+- Fashion, retail, manufacturing, or supply chain technology | Cloud platforms (AWS, Azure, GCP) | Frontend technologies (React, Vue.js) | Workflow orchestration tools (Airflow, dbt)
 
 **Karşılama durumum:** 
-- 
+- REST API (kısmen): Express ile API yazdım https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri
+- Veritabanı şeması (karşılıyor): SQL ile tablo tasarlayıp ilişkiler kurdum https://github.com/0Ens/development-07-sql-ve-veritabani
+- Dokümantasyon / teknik yazım (kısmen): projelerimi README ile belgeliyorum (kanıt linki eklenmedi, sen seçersen eklenir)
+- Takvim benzeri sistem (kısmen): kendi rezervasyon sistemimi kurdum (kanıt linki yok, ekibin mevcut bir sistemine bağlanmadı)
 
 **Zayıf / Eksik:**
-- 
+- Python ile backend / REST API (dilek): kısmen. Python projelerim var ama backend değil https://github.com/0Ens/swe101-02-veri-ve-ai
+- Veri pipeline / ETL: doğrulanamadı; ilgili proje için kanıt hatırlanmadı
+- Dashboard / BI (Tableau, Power BI): kanıtlanamadı
+- ERP ve üçüncü taraf sistem entegrasyonu: yok
+- Mevcut bir ekip sistemine entegrasyon (takvim, vb.): yok; rezervasyon sistemi kendi uygulamam
+- Code review: yok
+- Hata ayıklama örneği: somut bir örnek hatırlanmıyor
 
 ---
 
