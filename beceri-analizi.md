@@ -10,7 +10,11 @@ Kaynak: `ilan-analizi.md` içindeki 10 ilan.
 
 | Beceri | İlan sayısı (/10) | Çekirdek | Dilek |
 |---|---|---|---|
-| | | | |
+| Java | 4 | 4 | 0 |
+| Spring Boot | 2 | 2 | 0 |
+| Python | 4 | 4 | 0 |
+| Go | 3 | 3 | 0 |
+| Docker | 4 | 2 | 2 |
 
 ## En sık 5 beceri
 
