@@ -97,6 +97,7 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 
 **Karşılama durumum:** 
 - Yazılım mühendisliği son sınıf öğrencisiyim (Bu yazın sonunda mezun olmam bekleniyor), rol "New Grad" olduğu için uyuyor
+- Java Spring Boot (kısmen): origami-guide'ın backend'i Spring Boot ile yazıldı https://github.com/0Ens/origami-guide/blob/main/backend/pom.xml
 - JavaScript/TypeScript ile iyi seviyedeyim; backend projelerim Node.js ve Express ile https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri
 - İlişkisel veritabanı: SQLite ile repository katmanlı API https://github.com/0Ens/development-07-sql-ve-veritabani ve web sitesi projemde Supabase (PostgreSQL; repo private, mülakatta gösterilebilir)
 - Programlama temelleri: veri yapıları ve algoritma çalışmalarım https://github.com/0Ens/swe101-development-02-veri-yapilari-algoritmik-dusunme ve https://github.com/0Ens/swe101-development-14-mulakat-ve-leetcode
@@ -105,7 +106,7 @@ Bu ayrımı ilanın dilinden SEN çıkar.
 - Casual oyun (dilek, kısmen): tarayıcıda oynanan casual oyunum https://github.com/0Ens/swe101-development-12-rol-turu-embedded-game ve ayrı bir mobil uygulamam https://github.com/0Ens/development-11-rol-turu-mobile var, ama mobil oyun değil
 
 **Zayıf / Eksik:**
-- Java Spring Boot: eksik. Java dersi aldım ama Spring Boot ile proje yapmadım
+- Java Spring Boot: kısmen. origami-guide'ın backend'i Spring Boot ile yazıldı (https://github.com/0Ens/origami-guide/blob/main/backend/pom.xml), ama kişisel proje; ekip ya da iş deneyimim yok
 - İlişkisel olmayan veritabanı: eksik (Supabase de PostgreSQL, yani ilişkisel)
 - OOP ve tasarım desenleri: zayıf. Dersini aldım, repository pattern kullandım ama sınıf tabanlı bir OOP projem yok
 - C#: hiç kullanmadım (ilan Java, JS veya C# dediği için JS ile karşılıyorum)
