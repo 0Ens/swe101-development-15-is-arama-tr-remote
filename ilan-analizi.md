@@ -400,25 +400,41 @@ Not: İlan diploma şartı koymuyor ("Backgrounds we've seen succeed include mat
 
 | Alan | Bilgi |
 |---|---|
-| Rol | |
-| Şirket | |
-| Lokasyon / Remote | |
-| Pazar | TR / Remote |
-| Kaynak URL | |
-| Erişim tarihi | YYYY-AA-GG |
-| Maaş | (belirtilmemiş) |
+| Rol | Software Engineer (entry level) |
+| Şirket | Identity Digital |
+| Lokasyon / Remote | Bellevue, Washington (WA), hibrit |
+| Pazar | Diğer (ABD, WA, hibrit) |
+| Kaynak URL | https://www.indeed.com/viewjob?jk=e0815078c9a9312c&from=shareddesktop_copy |
+| Erişim tarihi | 2026-11-26 |
+| Maaş | $90,000 - $116,000 a year |
 
 **Çekirdek şartlar**
-- 
+- 0+ years of relevant experience developing enterprise software with object-oriented programming languages like C# .NET, Java, or other major languages.
+- Bachelor’s degree in Computer Science or Software Engineering. Master’s degree preferred. or combination of education and experience
+- Experience writing web applications and services, background services, and class libraries
+- Experience with SQL (MS-SQL / MySQL / PostgreSQL), SQL query language, NoSQL
+- Proficient in troubleshooting technical problems
+- Strong verbal and written communication skills
+- Ability to work across time zones as part of a global organization as needed
+- Reliable transportation to the workplace
+- Prolonged periods of sitting at a desk and working on a computer
+- Must be able to lift up to 15 pounds at times
 
 **Dilek listesi**
-- 
+- Experience with cloud technologies, service-oriented architecture (SOA), service bus, and queuing technologies (ilan "strong assets" diyor)
 
-**Karşılama durumum:** 
-- 
+**Karşılama durumum:**
+- Java backend (kısmen; enterprise deneyimi değil, kişisel proje): şu an Java ile geliştirdiğim origami-guide projesinin backend'i Maven ile yazılmış https://github.com/0Ens/origami-guide
+- Veritabanı (SQL, PostgreSQL): beauty center booking sitesini PostgreSQL ile yaptım (kanıt linki yok, repo özel)
 
 **Zayıf / Eksik:**
-- 
+- AWS (dilek): çalışmadım, sadece ders kapsamında
+- C# / .NET ve enterprise yazılım deneyimi: yok (yaptığım projeler kişisel, enterprise değil)
+- NoSQL: kullanmadım
+- Üretim desteği / on-call: yok
+- Hata ayıklama örneği: somut bir örnek yok
+- Diploma: "Bachelor's degree" şartı tam karşılanmıyor, mezuniyet yaz sonunda bekleniyor
+- ABD'de çalışma izni: ilan sponsorluk olup olmadığını belirtmiyor, durumum bilinmiyor
 
 ---
 
