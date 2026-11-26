@@ -15,6 +15,9 @@ Kaynak: `ilan-analizi.md` içindeki 10 ilan.
 | Python | 4 | 4 | 0 |
 | Go | 3 | 3 | 0 |
 | Docker | 4 | 2 | 2 |
+| SQL | 5 | 4 | 1 |
+| Git | 2 | 2 | 0 |
+| NoSQL | 3 | 2 | 1 |
 
 ## En sık 5 beceri
 
