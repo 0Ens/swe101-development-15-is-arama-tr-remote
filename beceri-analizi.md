@@ -18,6 +18,10 @@ Kaynak: `ilan-analizi.md` içindeki 10 ilan.
 | SQL | 5 | 4 | 1 |
 | Git | 2 | 2 | 0 |
 | NoSQL | 3 | 2 | 1 |
+| API (REST kelimesi ilanlarda geçmiyor) | 4 | 3 | 1 |
+| Test | 3 | 3 | 0 |
+| CI/CD | 2 | 1 | 1 |
+| AWS | 3 | 2 | 1 |
 
 ## En sık 5 beceri
 
