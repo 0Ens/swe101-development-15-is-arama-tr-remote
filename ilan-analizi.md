@@ -463,12 +463,10 @@ Not: İlan diploma şartı koymuyor ("Backgrounds we've seen succeed include mat
 
 - Familiarity and/or a strong interest in modern infrastructure and tools like docker, spring boot, aws, terraform, python
 
-- Background in financial services is a bonus, but not required
-
-
 
 **Dilek listesi**
 - Experience with microservices and event-based asynchronous architecture is a plus
+- Background in financial services is a bonus, but not required
 
 **Karşılama durumum:** 
 - Java + Spring Boot (kısmen): origami-guide projesinin backend'i Java ile Spring Boot üzerinde yazıldı; kişisel proje, kurumsal deneyim yok https://github.com/0Ens/origami-guide
@@ -481,6 +479,7 @@ Not: İlan diploma şartı koymuyor ("Backgrounds we've seen succeed include mat
 - AWS ve Terraform (çekirdek "familiarity"): yok
 - Mikroservis ve event-based mimari (dilek): yok
 - Finans / bankacılık (dilek): deneyim yok, ilgi olabilir ama belirsiz
+- Almanya çalışma izni / relocation durumum: bilinmiyor; ilan "work from abroad" ve "relocation desteği" yazıyor ama detay vermiyor
 
 
 ---
