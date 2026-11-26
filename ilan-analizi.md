@@ -442,25 +442,45 @@ Not: İlan diploma şartı koymuyor ("Backgrounds we've seen succeed include mat
 
 | Alan | Bilgi |
 |---|---|
-| Rol | |
-| Şirket | |
-| Lokasyon / Remote | |
-| Pazar | TR / Remote |
-| Kaynak URL | |
-| Erişim tarihi | YYYY-AA-GG |
+| Rol | Junior Backend Software Engineer (Kotlin / Java) - Banking Platform (m/f/x) |
+| Şirket | Scalable Capital |
+| Lokasyon / Remote | Münih, Almanya (sayfada hibrit ya da remote yazmıyor; "work from abroad" ve "relocation desteği" var) |
+| Pazar | Diğer (Almanya, Münih) |
+| Kaynak URL | https://www.linkedin.com/jobs/view/4483543516 |
+| Erişim tarihi | 2026-11-27 |
 | Maaş | (belirtilmemiş) |
 
 **Çekirdek şartlar**
-- 
+- A university degree in computer science, engineering, or a related field, or comparable qualifications
+
+- A good understanding of core programming concepts like data structures and algorithms
+
+- Knowledge in java and/or kotlin programming languages
+
+- Passion for well architectured, testable and clean code
+
+- Excellent communication and problem solving skills
+
+- Familiarity and/or a strong interest in modern infrastructure and tools like docker, spring boot, aws, terraform, python
+
+- Background in financial services is a bonus, but not required
+
+
 
 **Dilek listesi**
-- 
+- Experience with microservices and event-based asynchronous architecture is a plus
 
 **Karşılama durumum:** 
-- 
+- Java + Spring Boot (kısmen): origami-guide projesinin backend'i Java ile Spring Boot üzerinde yazıldı; kişisel proje, kurumsal deneyim yok https://github.com/0Ens/origami-guide
+- Docker: origami-guide ve development-10 projelerinde Docker kullandım https://github.com/0Ens/development-10-deployment-ve-docker
+- Test yazımı (çekirdek "testable code"): origami-guide backend'inde test dosyaları var https://github.com/0Ens/origami-guide/tree/main/backend/src/test ("otomatik test" terimine aşina değilim, ama projelerde test yazdığımı söylüyorum)
+- Veri yapıları ve algoritma (çekirdek): leetcode çözümlerim https://github.com/0Ens/swe101-development-14-mulakat-ve-leetcode
 
 **Zayıf / Eksik:**
-- 
+- Kotlin: yok (çekirdekte Java ya da Kotlin isteniyor, Java karşılıyor)
+- AWS ve Terraform (çekirdek "familiarity"): yok
+- Mikroservis ve event-based mimari (dilek): yok
+- Finans / bankacılık (dilek): deneyim yok, ilgi olabilir ama belirsiz
 
 
 ---
