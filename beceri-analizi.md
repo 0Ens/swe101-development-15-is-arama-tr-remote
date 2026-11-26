@@ -4,7 +4,13 @@ Kaynak: `ilan-analizi.md` içindeki 10 ilan.
 
 ## Sayım yöntemi
 
-<!-- Nasıl saydın? Örn: bir beceri bir ilanda birden fazla geçse de 1 sayılır; çekirdek ve dilek listesini ayrı mı saydın, birlikte mi? -->
+- Her beceri bir ilanda kaç kez geçerse geçsin **1** sayıldı.
+- Çekirdek ve dilek ayrı sayıldı. Bir beceri hem çekirdekte hem dilekte geçiyorsa her iki sütuna da yazıldı, ama "İlan sayısı" sütununda bir kez sayıldı. Bu yüzden bazı satırlarda Çekirdek + Dilek toplamı İlan sayısından büyük olabilir. Docker satırında bu durum var: İlan 1 hem çekirdekte hem dilekte Docker geçiyor.
+- Sadece **ilanın kendi cümlesi** sayıldı. Karşılama, Zayıf ve kendi notlarım sayıma girmedi.
+- "Örnek" listelerde geçen diller (ör. "such as Java, JavaScript, or C#", "e.g. Python, Java, Go") ve "veya" ile verilen seçenekler (ör. "Go or Python") sayıldı.
+- Kelime farklılıkları: "MySQL" ve "PostgreSQL" SQL'e, "API development" API'ye sayıldı. "REST" kelimesi hiçbir ilanda geçmediği için beceri "API" olarak adlandırıldı.
+- Tek kelime ile sayılan beceriler: "tests" ve "testable" test başlığına sayıldı.
+- Sayımlar `ilan-analizi.md` içindeki 10 ilanın metninden kontrol edildi.
 
 ## Tüm beceriler (ham sayım)
 
@@ -14,7 +20,7 @@ Kaynak: `ilan-analizi.md` içindeki 10 ilan.
 | Spring Boot | 2 | 2 | 0 |
 | Python | 4 | 4 | 0 |
 | Go | 3 | 3 | 0 |
-| Docker | 4 | 2 | 2 |
+| Docker | 4 | 2 | 3 |
 | SQL | 5 | 4 | 1 |
 | Git | 2 | 2 | 0 |
 | NoSQL | 3 | 2 | 1 |
