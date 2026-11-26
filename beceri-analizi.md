@@ -27,11 +27,11 @@ Kaynak: `ilan-analizi.md` içindeki 10 ilan.
 
 | # | Beceri | Sayı (/10) | Durum | Kanıt (path kartı / repo URL) |
 |---|---|---|---|---|
-| 1 | | | ✅ karşılandı / ❌ eksik | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
+| 1 | SQL | 5 | ✅ karşılandı | https://github.com/0Ens/development-07-sql-ve-veritabani (repository katmanlı API, SQLite) |
+| 2 | API (REST) | 4 | ✅ karşılandı | https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri (Express API) |
+| 3 | Docker | 4 | kısmen | https://github.com/0Ens/development-10-deployment-ve-docker (Dockerfile yolu henüz doğrulanmadı) |
+| 4 | Java | 4 | kısmen | https://github.com/0Ens/origami-guide/blob/main/backend/pom.xml (kişisel proje, ekip deneyimi yok) |
+| 5 | Python | 4 | ❌ eksik | https://github.com/0Ens/swe101-02-veri-ve-ai (veri projesi, backend değil) |
 
 ## Capstone seçimi
 
