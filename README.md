@@ -65,4 +65,4 @@ Testlerin hatayı yakaladığını görmek için bir testi bilerek bozdum, `FAIL
 
 ## Ne öğrendim
 
-İş arama kısmı en zorlayıcı kısımlardan biriydi. Hem TR hem global pazarda uygun ilan bulmak aşırı zordu; burada sabretmeyi öğrendim. Çekirdek şartlar ve dilek listeleri çıkarttım, hangi yeteneğin ne kadar çok istendiğini gördüm ve ona göre bir capstone oluşturdum. Başvuru taslağı yazmak biraz zorladı. Genel olarak iş bulma ve başvuru sürecinin nasıl yönetilmesi gerektiğini öğrendim.
+İş arama kısmı en zorlayıcı kısımlardan biriydi. Hem TR hem global pazarda uygun ilan bulmak aşırı zordu; burada sabretmeyi öğrendim. Çekirdek şartlar ve dilek listeleri çıkarttım, hangi yeteneğin ne kadar çok istendiğini gördüm ve ona göre bir capstone seçtim. Başvuru taslağı yazmak biraz zorladı. Genel olarak iş bulma ve başvuru sürecinin nasıl yönetilmesi gerektiğini öğrendim.

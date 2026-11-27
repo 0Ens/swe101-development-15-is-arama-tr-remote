@@ -35,10 +35,10 @@ Kaynak: `ilan-analizi.md` içindeki 10 ilan.
 |---|---|---|---|---|
 | 1 | SQL | 5 | ✅ karşılandı | https://github.com/0Ens/development-07-sql-ve-veritabani (repository katmanlı API, SQLite) |
 | 2 | API (REST) | 4 | ✅ karşılandı | https://github.com/0Ens/development-08-auth-ve-guvenlik-temelleri (Express API) |
-| 3 | Docker | 4 | kısmen | https://github.com/0Ens/development-10-deployment-ve-docker (Dockerfile yolu dogrulandi) |
+| 3 | Docker | 4 | kısmen | https://github.com/0Ens/development-10-deployment-ve-docker/blob/main/server/Dockerfile (Dockerfile yolu doğrulandı) |
 | 4 | Java | 4 | kısmen | https://github.com/0Ens/origami-guide/blob/main/backend/pom.xml (kişisel proje, ekip deneyimi yok) |
 | 5 | Python | 4 | ❌ eksik | https://github.com/0Ens/swe101-02-veri-ve-ai (veri projesi, backend değil) |
 
 ## Capstone seçimi
 
-Capstone adayım, SQL veritabanı kullanan bir Python REST API'si. Ödevde topladığım 10 ilanda sık istenen gereksinimler SQL (5/10) ve Python (4/10) oldu; bu yüzden iki beceriyi de içeren bir proje yapmak istedim. Python bilgim var ama bu dilde bir proje yapmadım; bu projeyle Python deneyimsizliğimi kapatacağım. SQL'de zaten bir temelim var (development-07), bu projede kapsamımı genişleteceğim. En büyük riskim Python deneyimsizliğim; bu yüzden kapsamı küçük tutup önce tek bir endpoint ve veritabanı şemasıyla başlamayı planlıyorum.
+Capstone adayım, SQL veritabanı kullanan bir Python REST API'si. Ödevde topladığım 10 ilanda sık istenen gereksinimler SQL (5/10) ve Python (4/10) oldu; bu yüzden iki beceriyi de içeren bir proje yapmak istedim. Python bilgim var ama bu dilde bir backend projesi yapmadım; bu projeyle Python backend deneyimsizliğimi kapatacağım. SQL'de zaten bir temelim var (development-07), bu projede kapsamımı genişleteceğim. En büyük riskim Python backend deneyimsizliğim; bu yüzden kapsamı küçük tutup önce tek bir endpoint ve veritabanı şemasıyla başlamayı planlıyorum.
