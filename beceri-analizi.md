@@ -41,4 +41,4 @@ Kaynak: `ilan-analizi.md` içindeki 10 ilan.
 
 ## Capstone seçimi
 
-<!-- Bir paragraf: Bu veriye göre hangi capstone adayını seçeceksin ve neden? "Ne inşa edersem işe yarar?" sorusunun yazılı cevabı. -->
+Capstone adayım, SQL veritabanı kullanan bir Python REST API'si. Ödevde topladığım 10 ilanda sık istenen gereksinimler SQL (5/10) ve Python (4/10) oldu; bu yüzden iki beceriyi de içeren bir proje yapmak istedim. Python bilgim var ama bu dilde bir proje yapmadım; bu projeyle Python deneyimsizliğimi kapatacağım. SQL'de zaten bir temelim var (development-07), bu projede kapsamımı genişleteceğim. En büyük riskim Python deneyimsizliğim; bu yüzden kapsamı küçük tutup önce tek bir endpoint ve veritabanı şemasıyla başlamayı planlıyorum.
