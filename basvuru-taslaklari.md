@@ -27,7 +27,7 @@ Git'te değişikliklerimi add, commit ve push ile GitHub'a gönderdim. Projedeki
 
 Sunucu için yazdığım Dockerfile FROM, WORKDIR, COPY, RUN, ENV, USER, EXPOSE, CMD adımlarıyla uygulamayı paketliyor: https://github.com/0Ens/development-10-deployment-ve-docker/blob/main/server/Dockerfile
 
-MEDULA şirketinde 20 iş günlük zorunlu stajımda backend alanında çalıştım. İngilizce teknik dokümantasyonu okuyup toplantılara katılabiliyorum.
+MEDULA'daki 20 iş günlük zorunlu stajımda programlama temelleri, veri yapıları ve algoritma eğitimi aldım; sonrasında mentör programına devam ederek REST API, SQL ve JWT ile projeler geliştirdim. İngilizce teknik dokümantasyonu okuyup toplantılara katılabiliyorum.
 
 Teşekkür ederim.
 
